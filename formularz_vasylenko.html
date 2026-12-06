@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Formularz zgłoszenia do turnieju</title>
+  <a href="index.html"> wróć </a>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 20px;
+    }
+    .row {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 15px;
+      align-items: flex-start;
+    }
+    .col {
+      flex: 1;
+    }
+    input[type="text"],
+    input[type="password"],
+    select,
+    textarea {
+      width: 100%;
+      box-sizing: border-box;
+      margin-top: 4px;
+      margin-bottom: 10px;
+    }
+    textarea {
+      height: 130px;
+    }
+    label {
+      display: block;
+      margin: 4px 0;
+    }
+    .inline label {
+      display: inline-block;
+      margin-right: 12px;
+    }
+    .action-btn {
+      display: block;
+      margin-bottom: 8px;
+      padding: 4px 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <form action="#" method="get">
+    <h1>Formularz zgłoszenia do turnieju</h1>
+
+    <div class="row">
+      <div class="col">
+        <label>Imię
+          <input type="text" name="imie">
+        </label>
+      </div>
+      <div class="col">
+        <label>Nazwisko
+          <input type="text" name="nazwisko">
+        </label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <label>Jaki region serwerów preferujesz?
+          <select name="region">
+            <option>Azja</option>
+            <option>Ameryka</option>
+            <option>Europa</option>
+          </select>
+        </label>
+      </div>
+      <div class="col">
+        <label>Jak oceniasz wydajność swojego komputera?
+          <select name="wydajnosc">
+            <option>Mocna</option>
+            <option>Przeciętna</option>
+            <option>Słaba</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <p><b>Ile osób jest w Twojej drużynie?</b></p>
+        <label><input type="checkbox" name="osoby" value="5"> 5</label>
+        <label><input type="checkbox" name="osoby" value="4"> 4</label>
+        <label><input type="checkbox" name="osoby" value="3"> 3</label>
+        <label><input type="checkbox" name="osoby" value="2"> 2</label>
+        <label><input type="checkbox" name="osoby" value="1"> 1</label>
+      </div>
+
+      <div class="col">
+        <p><b>Czy masz doświadczenie w grze?</b></p>
+        <label><input type="checkbox" name="doswiadczenie" value="tak"> Tak</label>
+        <label><input type="checkbox" name="doswiadczenie" value="srednio"> Średnio, jestem początkujący</label>
+        <label><input type="checkbox" name="doswiadczenie" value="nie_w_tej"> Tak, ale nie w tej grze</label>
+        <label><input type="checkbox" name="doswiadczenie" value="nie"> Nie</label>
+      </div>
+
+      <div class="col">
+        <p><b>Czy korzystasz z:</b></p>
+        <label><input type="radio" name="korzystasz" value="steam"> Steam</label>
+        <label><input type="radio" name="korzystasz" value="faceit"> Faceit</label>
+        <label><input type="radio" name="korzystasz" value="reddit"> Reddit</label>
+        <label><input type="radio" name="korzystasz" value="github"> GitHub</label>
+        <label><input type="radio" name="korzystasz" value="hltv"> HLTV</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <p><b>Jaki format turnieju preferujesz?</b></p>
+        <label><input type="checkbox" name="format" value="BO1"> BO1</label>
+        <label><input type="checkbox" name="format" value="BO3"> BO3</label>
+        <label><input type="checkbox" name="format" value="BO5"> BO5</label>
+      </div>
+
+      <div class="col">
+        <p><b>Czy posiadasz konto na:</b></p>
+        <div class="inline">
+          <label><input type="radio" name="konto" value="steam"> Steam</label>
+          <label><input type="radio" name="konto" value="faceit"> Faceit</label>
+          <label><input type="radio" name="konto" value="csstats"> CSStats</label>
+        </div>
+
+        <p><b>Twoje zainteresowania:</b></p>
+        <div class="inline">
+          <label><input type="radio" name="zainteresowania" value="sport"> Sport</label>
+          <label><input type="radio" name="zainteresowania" value="esport"> E-sport</label>
+          <label><input type="radio" name="zainteresowania" value="muzyka"> Muzyka</label>
+          <label><input type="radio" name="zainteresowania" value="filmy"> Filmy</label>
+        </div>
+      </div>
+    </div>
+     <label>Dlaczego chcesz wziąć udział w turnieju?
+          <input type="text" name="zachem_na_turik">
+        </label>
+      <div class="col" style="padding-top: 22px;">
+        <input type="password" name="haslo" placeholder="Wpisz hasło"><br>
+        <button type="button" class="action-btn">Zrób kopię</button>
+        <button type="button" class="action-btn">Wyślij kopię na maila</button>
+        <button type="button" class="action-btn">Wyślij odp. na maila</button>
+        <button type="submit" style="margin-top: 4px; padding: 6px 18px;">Wyślij</button>
+      </div>
+    </div>
+
+  </form>
+
+</body>
+</html>
